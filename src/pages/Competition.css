@@ -1,0 +1,151 @@
+.competition {
+  padding-top: calc(var(--navbar-height) + var(--space-2xl));
+  padding-bottom: var(--space-4xl);
+  min-height: 100vh;
+}
+
+.competition__header { margin-bottom: var(--space-2xl); }
+.competition__header h1 { margin-top: var(--space-sm); }
+
+.competition__desc {
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+  max-width: 600px;
+  margin-top: var(--space-sm);
+  line-height: 1.7;
+}
+
+/* Cards */
+.competition__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-3xl);
+}
+
+.competition__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.competition__card--ended {
+  opacity: 0.7;
+}
+
+.competition__card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.competition__prize {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent-warning);
+}
+
+.competition__card h3 {
+  font-size: var(--text-lg);
+  line-height: 1.4;
+}
+
+.competition__card-desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.competition__card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Leaderboard */
+.competition__leaderboard {
+  margin-top: var(--space-2xl);
+}
+
+.competition__leaderboard h2 {
+  font-size: var(--text-2xl);
+}
+
+.competition__lb-subtitle {
+  color: var(--text-tertiary);
+  font-size: var(--text-sm);
+  margin: var(--space-xs) 0 var(--space-xl);
+}
+
+.leaderboard__table-wrap {
+  overflow-x: auto;
+}
+
+.leaderboard__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.leaderboard__table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.leaderboard__table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.leaderboard__row--top td {
+  background: rgba(79, 142, 255, 0.03);
+}
+
+.leaderboard__rank {
+  font-size: var(--text-lg);
+  text-align: center;
+  width: 40px;
+}
+
+.leaderboard__team {
+  font-weight: 600;
+  font-family: var(--font-display);
+}
+
+.leaderboard__score {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.leaderboard__delta--up {
+  color: var(--accent-success);
+  font-family: var(--font-mono);
+}
+
+.leaderboard__delta--down {
+  color: var(--accent-danger);
+  font-family: var(--font-mono);
+}
+
+.leaderboard__submissions {
+  color: var(--text-tertiary);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 768px) {
+  .competition__cards {
+    grid-template-columns: 1fr;
+  }
+}

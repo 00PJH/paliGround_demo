@@ -1,0 +1,158 @@
+.education {
+  padding-top: calc(var(--navbar-height) + var(--space-2xl));
+  padding-bottom: var(--space-4xl);
+  min-height: 100vh;
+}
+
+.education__header { margin-bottom: var(--space-3xl); }
+.education__header h1 {
+  margin-top: var(--space-sm);
+  font-size: clamp(2rem, 4vw, var(--text-5xl));
+}
+
+.education__desc {
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+  max-width: 620px;
+  margin-top: var(--space-md);
+  line-height: 1.7;
+}
+
+/* Features Bento Grid */
+.education__features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-4xl);
+}
+
+.education__feature {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.education__feature-icon {
+  font-size: 32px;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-primary-soft);
+  border-radius: var(--radius-md);
+}
+
+.education__feature h3 {
+  font-size: var(--text-lg);
+}
+
+.education__feature p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Pricing */
+.education__pricing {
+  text-align: center;
+}
+
+.education__pricing h2 {
+  font-size: var(--text-3xl);
+}
+
+.education__pricing-sub {
+  color: var(--text-secondary);
+  margin: var(--space-sm) 0 var(--space-2xl);
+}
+
+.education__pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  text-align: left;
+}
+
+.education__plan {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  position: relative;
+}
+
+.education__plan--highlighted {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-elevated), 0 0 40px rgba(79, 142, 255, 0.1);
+}
+
+.education__plan-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: var(--gradient-primary);
+  color: #fff;
+  padding: 4px 16px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.education__plan h3 {
+  font-size: var(--text-2xl);
+}
+
+.education__plan-desc {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+.education__plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.education__plan-amount {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.education__plan-unit {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+.education__plan-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  flex: 1;
+}
+
+.education__plan-features li {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+@media (max-width: 1024px) {
+  .education__features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .education__pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .education__features {
+    grid-template-columns: 1fr;
+  }
+}
